@@ -1,0 +1,101 @@
+Player_1;Player_2;Winner;Rank_1;Rank_2;Pts_1;Pts_2;score
+Murray A.;Dimitrov G.;Murray A.;3;48;8000;866;7-6 6-4   
+Ferrer D.;Kamke T.;Ferrer D.;5;98;6505;563;6-3 6-2   
+Berdych T.;Devvarman S.;Berdych T.;6;663;4680;32;6-3 6-1   
+Gasquet R.;Hernych J.;Gasquet R.;10;193;2515;245;6-3 6-4   
+Gasquet R.;Lacko L.;Gasquet R.;10;51;2515;827;6-1 6-3   
+Cilic M.;Stakhovsky S.;Cilic M.;15;103;2210;538;4-6 6-2 6-3  
+Cilic M.;Paire B.;Paire B.;15;47;2210;867;4-6 6-1 5-7  
+Simon G.;Falla A.;Simon G.;16;54;2165;809;7-6 7-6   
+Wawrinka S.;Stebe C-M.;Wawrinka S.;17;177;1900;295;6-4 6-3   
+Dolgopolov O.;Nishikori K.;Nishikori K.;18;19;1855;1830;4-6 6-7   
+Nishikori K.;Matosevic M.;Nishikori K.;19;49;1830;845;7-5 6-2   
+Nishikori K.;Robredo T.;Nishikori K.;19;114;1830;495;6-3 6-3   
+Nishikori K.;Murray A.;Murray A.;19;3;1830;8000;4-6 0-2   
+Kohlschreiber P.;Falla A.;Kohlschreiber P.;19;53;1770;821;7-6 4-6 6-3  
+Kohlschreiber P.;Monfils G.;Monfils G.;20;77;1770;660;4-6 6-2 4-6  
+Querrey S.;Rochus O.;Querrey S.;22;89;1650;577;7-5 6-3   
+Youzhny M.;Becker B.;Youzhny M.;25;65;1335;741;4-6 7-6 6-1  
+Youzhny M.;Davydenko N.;Davydenko N.;25;44;1335;885;5-7 3-6   
+Janowicz J.;Baker B.;Baker B.;26;59;1299;756;6-4 6-7 4-6  
+Mayer F.;Giraldo S.;Mayer F.;28;57;1215;778;6-4 6-4   
+Mayer F.;Baghdatis M.;Baghdatis M.;28;36;1215;1070;4-6 2-6   
+Melzer J.;Jones G.;Jones G.;29;373;1177;108;6-7 2-6   
+Klizan M.;Malisse X.;Malisse X.;30;62;1175;746;6-7 6-3 3-6  
+Chardy J.;Brands D.;Brands D.;32;153;1131;367;4-6 4-6   
+Bellucci T.;Goffin D.;Bellucci T.;32;50;1112;843;7-6 6-2   
+Bellucci T.;Lacko L.;Lacko L.;32;48;1112;872;3-6 5-7   
+Benneteau J.;Nieminen J.;Nieminen J.;35;41;1075;927;3-6 6-2 1-6  
+Baghdatis M.;Simon G.;Baghdatis M.;36;16;1070;2165;6-3 6-4   
+Troicki V.;Phau B.;Troicki V.;38;75;1055;668;6-3 3-6 6-4  
+Nieminen J.;Dolgopolov O.;Dolgopolov O.;41;18;927;1855;2-6 1-4   
+Andujar P.;Rosol L.;Rosol L.;42;73;915;679;2-6 6-7   
+Istomin D.;Klizan M.;Istomin D.;43;30;897;1175;6-1 6-2   
+Istomin D.;Hewitt L.;Istomin D.;43;83;897;625;7-5 7-5   
+Istomin D.;Murray A.;Murray A.;43;3;897;8000;4-6 6-7   
+Paire B.;Lu Y.H.;Lu Y.H.;43;60;937;754;3-6 6-2 2-6  
+Davydenko N.;Hanescu V.;Davydenko N.;44;62;885;753;6-2 6-3   
+Davydenko N.;Bolelli S.;Davydenko N.;44;84;885;623;6-1 6-1   
+Davydenko N.;Ferrer D.;Davydenko N.;44;5;885;6505;6-2 6-3   
+Davydenko N.;Gasquet R.;Gasquet R.;44;10;885;2515;6-3 6-7 3-6  
+Fognini F.;Zemlja G.;Zemlja G.;45;55;880;782;2-6 6-3 4-6  
+Goffin D.;Ebden M.;Goffin D.;46;105;868;529;6-2 6-2   
+Goffin D.;Melzer J.;Melzer J.;46;29;868;1177;4-6 6-7   
+Dimitrov G.;Raonic M.;Dimitrov G.;48;13;866;2380;6-3 6-4   
+Dimitrov G.;Melzer J.;Dimitrov G.;48;29;866;1177;6-3 6-2   
+Dimitrov G.;Baghdatis M.;Dimitrov G.;48;36;866;1070;6-3 5-7 7-6  
+Ramos A.;Lorenzi P.;Lorenzi P.;50;64;830;744;6-7 1-6   
+Lacko L.;Garcia-Lopez G.;Lacko L.;51;76;827;667;6-1 2-6 6-4  
+Lacko L.;Troicki V.;Lacko L.;51;38;827;1055;6-3 7-5   
+Falla A.;Zemlja G.;Falla A.;53;56;821;770;6-4 3-1   
+Falla A.;Levine J.;Falla A.;54;104;809;530;6-1 7-6   
+Zemlja G.;Gasquet R.;Gasquet R.;55;10;782;2515;7-6 4-6 6-7  
+Haase R.;Bedene A.;Bedene A.;56;86;780;583;5-7 3-6   
+Lorenzi P.;Lacko L.;Lacko L.;57;48;769;872;3-6 3-6   
+Lu Y.H.;Bachinger M.;Bachinger M.;59;123;759;462;4-6 6-3 4-6  
+Soeda G.;Amritraj P.;Soeda G.;60;549;758;51;7-6 3-6 6-4  
+Soeda G.;Tipsarevic J.;Tipsarevic J.;60;9;758;2990;2-6 4-6   
+Baker B.;Dimitrov G.;Dimitrov G.;61;48;756;866;3-6 6-7   
+Giraldo S.;Soeda G.;Giraldo S.;63;73;743;701;6-1 6-0   
+Giraldo S.;Malisse X.;Malisse X.;63;62;743;746;6-7 4-6   
+Lorenzi P.;Rosol L.;Lorenzi P.;64;73;744;679;6-0 6-4   
+Lorenzi P.;Ferrer D.;Ferrer D.;64;5;744;6505;3-6 0-6   
+Sijsling I.;Haase R.;Sijsling I.;70;54;706;800;3-6 6-3 7-5  
+Dodig I.;Kohlschreiber P.;Kohlschreiber P.;72;20;695;1770;6-7 1-6   
+Kubot L.;Lopez F.;Kubot L.;74;40;675;1005;6-4 6-2   
+Monfils G.;Brands D.;Brands D.;77;153;660;367;1-6 5-7   
+Ito T.;Millman J.;Millman J.;79;199;655;239;4-6 1-6   
+Bautista R.;Kavcic B.;Bautista R.;80;94;648;569;7-6 6-2   
+Bautista R.;Berdych T.;Bautista R.;80;6;648;4680;7-5 2-6 6-3  
+Bautista R.;Paire B.;Bautista R.;80;47;648;867;3-6 6-1 6-4  
+Bautista R.;Tipsarevic J.;Tipsarevic J.;80;9;648;2990;6-3 1-6 3-6  
+Donskoy E.;Soeda G.;Soeda G.;81;60;637;758;1-6 2-6   
+Bolelli S.;Gimeno-Traver D.;Bolelli S.;84;70;623;704;6-3 6-7 7-6  
+Bolelli S.;Kubot L.;Bolelli S.;84;74;623;675;2-6 6-4 6-4  
+Bedene A.;Sousa J.;Bedene A.;86;101;583;546;6-3 6-2   
+Bedene A.;Wawrinka S.;Bedene A.;86;17;583;1900;6-2 7-6   
+Bedene A.;Tipsarevic J.;Tipsarevic J.;86;9;583;2990;6-4 2-6 2-6  
+Rochus O.;Ramos A.;Rochus O.;89;51;577;830;6-2 5-7 6-2  
+Rufin G.;Amritraj P.;Amritraj P.;92;549;574;51;7-6 2-6 3-6  
+Cipolla F.;Paire B.;Paire B.;95;47;568;867;3-6 4-6   
+Kamke T.;Ramirez-Hidalgo R.;Kamke T.;98;50;563;830;6-1 6-2   
+Monfils G.;Becker B.;Monfils G.;99;65;555;730;6-7 6-3 6-4  
+Roger-Vasselin E.;Kuznetsov An.;Roger-Vasselin E.;102;78;545;660;6-3 6-4   
+Roger-Vasselin E.;Tipsarevic J.;Tipsarevic J.;102;9;545;2990;2-6 3-6   
+Stakhovsky S.;Bemelmans R.;Stakhovsky S.;103;111;538;509;7-6 7-6   
+Sela D.;Paire B.;Paire B.;109;47;512;867;1-6 0-6   
+Robredo T.;Harrison R.;Robredo T.;114;69;495;710;6-4 7-6   
+Bachinger M.;Bautista R.;Bautista R.;123;80;462;648;6-7 3-6   
+Ram R.;Sela D.;Sela D.;132;109;427;512;4-6 1-6   
+Kudla D.;Melzer J.;Melzer J.;137;29;402;1177;6-2 4-6 4-6  
+Brands D.;Gasquet R.;Gasquet R.;153;10;367;2515;5-7 5-7   
+Kunitsyn I.;Hewitt L.;Hewitt L.;162;83;339;625;3-6 6-4 2-6  
+Brown D.;Ferrer D.;Ferrer D.;167;5;322;6505;7-5 3-6 2-6  
+Stebe C-M.;Sijsling I.;Stebe C-M.;177;68;295;712;6-4 6-4   
+Millman J.;Murray A.;Murray A.;199;3;239;8000;1-6 7-5 3-6  
+Bhambri Y.;Haase R.;Haase R.;217;56;220;780;5-7 3-6   
+Mitchell B.;Baghdatis M.;Baghdatis M.;326;36;137;1070;4-6 4-6   
+King-Turner D.;Levine J.;Levine J.;376;104;107;530;2-6 2-6   
+Safwat M.;Brands D.;Brands D.;455;153;78;367;6-4 3-6 2-6  
+Devvarman S.;Hajek J.;Devvarman S.;663;106;32;527;6-3 6-3   
+Zayed M. S.;Monfils G.;Monfils G.;1855;77;1;660;0-6 3-6   
